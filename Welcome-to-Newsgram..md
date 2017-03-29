@@ -16,7 +16,7 @@ Newsgram uses the Ionic framework for its portability on both iOS and Android mo
 3. Click on 'Preview an app' from the right drop down menu
 4. Enter the app id: 50537520 and load the app
 
-#Features
+# Features
 The app is designed and developed to be a prototype only, for the purpose of demonstrating how technology can be used to solve a journalistic issue. The main features that were implemented:
 ## Newsfeed
 * A newsfeed of posts (extracting data from a JSON file) that can be sorted by either popularity or date
